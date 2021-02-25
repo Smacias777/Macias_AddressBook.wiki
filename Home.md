@@ -59,7 +59,9 @@ ________________________________________________________________________________
 
 ![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d4.1.PNG)
 ![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d4.2.PNG)
-**Note!** After this is just returns to Main Menu
+
+**Note!** 
+After this is just returns to Main Menu
 
 # E.) Commit History
 ![](https://github.com/Smacias777/Macias_AddressBook/blob/master/commits.PNG)
