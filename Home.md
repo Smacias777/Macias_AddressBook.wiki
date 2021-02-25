@@ -36,8 +36,22 @@ Link: http://csweb01.csueastbay.edu/~nt3576/
 ![](https://github.com/Smacias777/Macias_AddressBook/blob/master/UML%20Class%20Diagram%20Project1.png)
 # D.) Working Screenshots
 * **Word Instance 1:**
+
+![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d1.1.PNG)
+![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d1.2.PNG)
 * **Word Instance 2:**
+
+![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d2.1.PNG)
+![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d2.2.PNG)
+![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d2.3.PNG)
 * **Word Instance 3:**
+
+![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d3.1.PNG)
+![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d3.2.PNG)
+![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d3.3.PNG)
 * **Word Instance 4:**
+
+![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d4.1.PNG)
+![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d4.2.PNG)
 # E.) Commit History
 # F.) Demonstrate Project
