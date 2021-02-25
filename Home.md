@@ -37,6 +37,7 @@ Link: http://csweb01.csueastbay.edu/~nt3576/
 # D.) Working Screenshots
 ___________________________________________________________________________________________________________________________________________
 * **Word Instance 1:**
+
 ![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d1.1.PNG)
 ![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d1.2.PNG)
 ___________________________________________________________________________________________________________________________________________
