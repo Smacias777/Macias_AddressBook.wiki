@@ -35,5 +35,9 @@ Link: http://csweb01.csueastbay.edu/~nt3576/
 # C.) UML/Design
 ![](https://github.com/Smacias777/Macias_AddressBook/blob/master/UML%20Class%20Diagram%20Project1.png)
 # D.) Working Screenshots
+* **Word Instance 1:**
+* **Word Instance 2:**
+* **Word Instance 3:**
+* **Word Instance 4:**
 # E.) Commit History
 # F.) Demonstrate Project
