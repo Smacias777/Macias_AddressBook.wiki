@@ -16,10 +16,22 @@ This section is quite simple, it displays all the AddressEntries in the AddressB
 * **Quit**
 Simply exits the program
 
-
-
    ### A2.) List of Classes
+* **Loading**
+Just asks the user for file name calls readFromFIle method
+* **Addition**
+Accepts input from the user to create a profile. 
+* **Removal**
+Asks the user for the last name of contact they wish to remove. This method uses a Linked List, O(n) for searching. However, it was assumed that many people wouldn’t have the same last name so something simple like a linked list could be used.
+* **Find**
+Simply takes input from the user and calls the find method
+* **Listing**
+Sorts the List then prints the new list
+* **Quit**
+Terminates the program
+
 # B.) JavaDoc URL:
+Link: http://csweb01.csueastbay.edu/~nt3576/
 # C.) UML/Design
 # D.) Working Screenshots
 # E.) Commit History
