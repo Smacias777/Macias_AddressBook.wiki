@@ -54,4 +54,5 @@ Link: http://csweb01.csueastbay.edu/~nt3576/
 ![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d4.1.PNG)
 ![](https://github.com/Smacias777/Macias_AddressBook/blob/master/screenshots_SectionD/d4.2.PNG)
 # E.) Commit History
+![](https://github.com/Smacias777/Macias_AddressBook/blob/master/commits.PNG)
 # F.) Demonstrate Project
